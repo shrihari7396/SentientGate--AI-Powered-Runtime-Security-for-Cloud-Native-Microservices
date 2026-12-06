@@ -5,10 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c6ac9c8a-cc7d-402c-b139-1477a4f9a716" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/terraform.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/SentientGate--AI-Powered-Runtime-Security-for-Cloud-Native-Microservices.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/SentientGate--AI-Powered-Runtime-Security-for-Cloud-Native-Microservices.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/deploy/k8s/values.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/deploy/k8s/values.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,61 +44,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.090737902894972" />
-      <entry key="MS500" value="4.955840125378437" />
-      <entry key="S2" value="12.128787831073515" />
-      <entry key="S5" value="17.788987700634628" />
-      <entry key="S10" value="21.50634127101386" />
-      <entry key="S30" value="25.74853484935615" />
-      <entry key="S60" value="27.243513823010716" />
-      <entry key="M2" value="28.08536951561743" />
-      <entry key="M5" value="28.624889348726064" />
-      <entry key="M10" value="28.81085543765335" />
-      <entry key="M15" value="28.87354695371931" />
-      <entry key="M30" value="28.93659425556111" />
-      <entry key="H1" value="28.96825215558273" />
-      <entry key="H2" value="28.984114813810532" />
-      <entry key="H4" value="28.992054588289093" />
-      <entry key="D1" value="28.998675373017715" />
-      <entry key="W1" value="28.999810757978487" />
+      <entry key="MS100" value="1.5615066887155247" />
+      <entry key="MS500" value="3.081040710910466" />
+      <entry key="S2" value="3.777798329093172" />
+      <entry key="S5" value="4.665723163200194" />
+      <entry key="S10" value="6.3131091240514445" />
+      <entry key="S30" value="10.809711795626788" />
+      <entry key="S60" value="13.592818374039927" />
+      <entry key="M2" value="15.601941818297142" />
+      <entry key="M5" value="22.70424969944891" />
+      <entry key="M10" value="43.27700155989156" />
+      <entry key="M15" value="60.226826740438284" />
+      <entry key="M30" value="88.09535783811253" />
+      <entry key="H1" value="108.1949801532775" />
+      <entry key="H2" value="120.2920859839895" />
+      <entry key="H4" value="126.93185567054256" />
+      <entry key="D1" value="132.79107125632277" />
+      <entry key="W1" value="133.82652349118703" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="S2" value="1.961533315318694E-188" />
+      <entry key="S5" value="8.26110753636284E-76" />
+      <entry key="S10" value="2.874214246774736E-38" />
+      <entry key="S30" value="3.0631837251351383E-13" />
+      <entry key="S60" value="5.534603621882183E-7" />
+      <entry key="M2" value="7.439491664006475E-4" />
+      <entry key="M5" value="0.056055380463296556" />
+      <entry key="M10" value="0.23676017499422616" />
+      <entry key="M15" value="0.3827123128782859" />
+      <entry key="M30" value="0.6186374648194907" />
+      <entry key="H1" value="0.7865351008184504" />
+      <entry key="H2" value="0.886868141731594" />
+      <entry key="H4" value="0.9417367688115368" />
+      <entry key="D1" value="0.9900449689722338" />
+      <entry key="W1" value="0.9985717475417749" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.9985064254401492" />
-      <entry key="MS500" value="4.907609772057601" />
-      <entry key="S2" value="12.09728233888251" />
-      <entry key="S5" value="17.767849612268854" />
-      <entry key="S10" value="21.490166270197182" />
-      <entry key="S30" value="25.739834514829088" />
-      <entry key="S60" value="27.238465367094232" />
-      <entry key="M2" value="28.082638431258058" />
-      <entry key="M5" value="28.623742498881786" />
-      <entry key="M10" value="28.810272516015402" />
-      <entry key="M15" value="28.873156196130427" />
-      <entry key="M30" value="28.93639779687795" />
-      <entry key="H1" value="28.968153654700867" />
-      <entry key="H2" value="28.98406549528758" />
-      <entry key="H4" value="28.992029911982435" />
-      <entry key="D1" value="28.998671257930464" />
-      <entry key="W1" value="28.999810170050818" />
+      <entry key="MS100" value="1.4472585046472357" />
+      <entry key="MS500" value="3.024656201536944" />
+      <entry key="S2" value="3.760072518910777" />
+      <entry key="S5" value="4.657670042002177" />
+      <entry key="S10" value="6.308309666249566" />
+      <entry key="S30" value="10.807382219927968" />
+      <entry key="S60" value="13.591422386631397" />
+      <entry key="M2" value="15.601896505264019" />
+      <entry key="M5" value="22.75964910981705" />
+      <entry key="M10" value="43.51288009387244" />
+      <entry key="M15" value="60.60864588583446" />
+      <entry key="M30" value="88.71329779581544" />
+      <entry key="H1" value="108.9810761056716" />
+      <entry key="H2" value="121.17870736708257" />
+      <entry key="H4" value="127.87346160234118" />
+      <entry key="D1" value="133.7810933225487" />
+      <entry key="W1" value="134.82509193922704" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -111,27 +110,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;KUBERNETES_SUPPRESS_CONFIG_CLUSTER_SUGGESTION&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.go.application.removed.from.services&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.go.formatter.settings.were.checked&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;creating-cd-pipeline&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/shrihari/Documents/PersonalProjects/SentientGate&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "KUBERNETES_SUPPRESS_CONFIG_CLUSTER_SUGGESTION": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.go.application.removed.from.services": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Terraform.Validate terraform.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/shrihari/Documents/temp",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "run.configurations.included.in.services": "true"
   }
-}</component>
+}]]></component>
   <component name="RunDashboard">
     <option name="configurationTypes">
       <set>
@@ -142,7 +145,7 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.DummyServiceApplication">
+  <component name="RunManager" selected="Terraform.Validate terraform">
     <configuration default="true" type="GoApplicationRunConfiguration" factoryName="Go Application">
       <module name="SentientGate--AI-Powered-Runtime-Security-for-Cloud-Native-Microservices" />
       <working_directory value="$PROJECT_DIR$" />
@@ -209,6 +212,32 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Validate terraform" type="TerraformConfigurationType" factoryName="Terraform validate" temporary="true" show_console_on_std_err="false" show_console_on_std_out="false">
+      <option name="allowRunningInParallel" value="false" />
+      <option name="commandType" value="VALIDATE" />
+      <option name="envFilePaths">
+        <list />
+      </option>
+      <option name="envs">
+        <map />
+      </option>
+      <option name="globalOptions" value="" />
+      <option name="passGlobalOptions" value="false" />
+      <option name="passParentEnvs" value="true" />
+      <option name="programArguments" value="" />
+      <option name="programParameters" value="validate" />
+      <option name="projectPathOnTarget" />
+      <option name="selectedOptions">
+        <list />
+      </option>
+      <option name="workingDirectory" value="$PROJECT_DIR$/deploy/terraform" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Terraform.Validate terraform" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
